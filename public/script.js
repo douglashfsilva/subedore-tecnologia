@@ -65,6 +65,12 @@ const scenarioData = {
     assistant: 'Qual problema essa ideia ajudaria a resolver e quem utilizaria a solução?',
     answer: 'Ela organizaria um serviço que hoje é feito de forma manual pela equipe.',
     diagnosis: '<strong>Diagnóstico inicial:</strong> o próximo passo é estruturar usuários, fluxos, funcionalidades essenciais e uma primeira versão validável.'
+  },
+  ia: {
+    user: 'Quero aplicar IA no meu negócio.',
+    assistant: 'Em qual etapa a IA poderia gerar mais valor: atendimento, organização de informações, análise ou automação de tarefas?',
+    answer: 'Quero que ela converse com clientes, entenda a necessidade e organize as informações para minha equipe.',
+    diagnosis: '<strong>Diagnóstico inicial:</strong> um agente especializado pode conduzir a descoberta, estruturar dados e preparar o próximo passo para a equipe com mais contexto.'
   }
 };
 
