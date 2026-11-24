@@ -237,6 +237,7 @@ h1 span, h2 span { background: linear-gradient(125deg, #fff 0%, #72d4ff 40%, #2e
 .portfolio-logo-arkeion img { max-height: 104px; }
 .portfolio-logo-be img { max-height: 88px; max-width: 310px; }
 .portfolio-logo-automotive img { max-height: 82px; max-width: 310px; }
+.portfolio-logo-jha img { max-height: 86px; max-width: 360px; width: 100%; object-fit: contain; }
 .portfolio-logo-tom img { max-height: 94px; max-width: 300px; border-radius: 0; }
 .portfolio-card h3 { font-size: 1.55rem; margin-bottom: 12px; }
 .portfolio-card > p { color: var(--muted); margin: 0; font-size: .9rem; }
@@ -320,11 +321,12 @@ h1 span, h2 span { background: linear-gradient(125deg, #fff 0%, #72d4ff 40%, #2e
 .authority-copy p { color: var(--muted); margin: 21px 0 0; }
 .authority-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 34px; }
 .authority-list span { padding: 13px 15px; border: 1px solid rgba(255,255,255,.06); border-radius: 12px; background: rgba(255,255,255,.022); color: #a8b7c9; font-size: .78rem; }
-.authority-logos { display: grid; grid-template-columns: repeat(5, 1fr); align-items: center; gap: 18px; margin-top: 40px; padding-top: 30px; border-top: 1px solid var(--line); }
+.authority-logos { display: grid; grid-template-columns: repeat(6, 1fr); align-items: center; gap: 18px; margin-top: 40px; padding-top: 30px; border-top: 1px solid var(--line); }
 .authority-logo { min-width: 0; min-height: 72px; display: flex; align-items: center; justify-content: center; padding: 10px 12px; border-radius: 14px; background: rgba(255,255,255,.018); border: 1px solid rgba(255,255,255,.045); }
 .authority-logo img { display: block; max-width: 100%; max-height: 54px; object-fit: contain; opacity: .72; filter: saturate(.76); transition: .22s ease; }
 .authority-logo:hover img { opacity: 1; filter: saturate(1); transform: translateY(-2px); }
 .authority-logo-arkeion img { max-height: 62px; }
+.authority-logo-jha img { max-height: 48px; max-width: 220px; width: 100%; object-fit: contain; }
 .authority-logo-tom img { max-height: 48px; }
 .sr-only { position: absolute !important; width: 1px !important; height: 1px !important; padding: 0 !important; margin: -1px !important; overflow: hidden !important; clip: rect(0,0,0,0) !important; white-space: nowrap !important; border: 0 !important; }
 
