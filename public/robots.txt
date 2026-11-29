@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://subedore.com.br/sitemap.xml
